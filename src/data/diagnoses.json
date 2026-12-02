@@ -134,5 +134,74 @@
         "description": "自分のペースで過ごして、しっかり元気を取り戻せるタイプです。好きなことに、落ち着いて向き合えます。"
       }
     ]
+  },
+  {
+    "id": "food",
+    "title": "restaurantの選び方診断",
+    "category": "店の選び方",
+    "description": "店を選ぶときのクセから、あなたの「選び方タイプ」が分かります。",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "restaurantで、まず何を見る？",
+        "choices": [
+          {
+            "id": "q1-1",
+            "text": "店の雰囲気",
+            "scoreTo": "result-a"
+          },
+          {
+            "id": "q1-2",
+            "text": "メニューや値段",
+            "scoreTo": "result-b"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": "気になるrestaurantを見つけたら？",
+        "choices": [
+          {
+            "id": "q2-1",
+            "text": "レビューや評判を調べてから決める",
+            "scoreTo": "result-b"
+          },
+          {
+            "id": "q2-2",
+            "text": "その場で入る",
+            "scoreTo": "result-a"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "text": "restaurantの選び方？",
+        "choices": [
+          {
+            "id": "q3-1",
+            "text": "その日の気分で選んで入る",
+            "scoreTo": "result-a"
+          },
+          {
+            "id": "q3-2",
+            "text": "内容や評判を確かめて、納得してから入る",
+            "scoreTo": "result-b"
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "result-a",
+        "title": "ピンとくる直感タイプ",
+        "description": "出会いの第一印象を大切にして、気持ちが動いた本を選べるタイプです。思いがけない一冊との出会いを楽しめます。"
+      },
+      {
+        "id": "result-b",
+        "title": "じっくり比較タイプ",
+        "description": "内容や評判を確かめて、納得してから選べるタイプです。選んだ本を、安心して楽しめます。"
+      }
+  
+]
   }
 ]
